@@ -1,0 +1,15 @@
+# Copy this file to vault-doctor.toml and edit it.
+# vault-doctor.toml is in .gitignore, so your real path stays private.
+# Use single quotes for Windows paths, so backslashes are not escapes.
+
+[vault]
+path = 'C:\Users\you\Documents\Obsidian\Main'
+notes_folder = "000 Zettelkasten"
+
+[rules]
+max_words = 600
+allowed_tags = [
+    "networking",
+    "programming",
+    "python",
+]
