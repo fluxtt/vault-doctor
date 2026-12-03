@@ -1,0 +1,23 @@
+# Python environment
+.venv/
+
+# Python cache and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local config (contains your real vault path)
+vault-doctor.toml
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
